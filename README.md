@@ -1,6 +1,6 @@
 # Suricata Network Intrusion Detection
 
-A hands-on network intrusion detection lab using Suricata, custom signatures, controlled Nmap reconnaissance, and alert analysis inside an isolated VirtualBox environment.
+network intrusion detection lab using Suricata, custom signatures, controlled Nmap reconnaissance, and alert analysis inside an isolated VirtualBox environment.
 
 ## Objective
 
